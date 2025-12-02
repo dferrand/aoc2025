@@ -1,0 +1,6 @@
+%.PGM:    private TGTRLS := V7R4M0
+
+AOC25011.PGM: private TGTRLS := V7R4M0
+AOC25011.PGM: aoc25011.pgm.sqlrpgle
+AOC25012.PGM: private TGTRLS := V7R4M0
+AOC25012.PGM: aoc25012.pgm.sqlrpgle

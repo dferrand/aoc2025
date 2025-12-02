@@ -1,0 +1,14 @@
+{
+    "description": "aoc25",
+    "version": "1.0.0",
+    "license": "",
+    "repository": "",
+    "includePath": [],
+    "objlib": "&lib1",
+    "curlib": "&lib1",
+    "preUsrLibl": [],
+    "postUsrLibl": [],
+    "setIBMiEnvCmd": [],
+    "tgtCcsid": "37",
+    "extensions": {}
+}
